@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Architecture of projects across Local-First Software, Open Research, and Open Texts">
+  <!-- Outer subtle frame -->
+  <rect x="1" y="1" width="1198" height="250" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Column 1: Software -->
+  <g>
+    <rect x="24" y="22" width="368" height="162" rx="8" fill="#121721" stroke="#21262d" stroke-width="1"/>
+    <rect x="24" y="22" width="368" height="3.5" rx="1.75" fill="#60a5fa"/>
+    <text x="44" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#7aa2f7">01 / RUNLUMI ECOSYSTEM</text>
+    <text x="44" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">Local-First Software &amp; Games</text>
+    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">RunLumi · Tini Apps (iOS) · Mac &amp; Windows</text>
+    <text x="44" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Lumi Dev · Lumi Verify · Web Apps · ClawPing</text>
+    <text x="44" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Streamentry Puzzles (76) · Golden Moments</text>
+    <text x="44" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8b949e">runlumi.app · offline · no ads or accounts</text>
+  </g>
+
+  <!-- Column 2: Research -->
+  <g>
+    <rect x="416" y="22" width="368" height="162" rx="8" fill="#121721" stroke="#21262d" stroke-width="1"/>
+    <rect x="416" y="22" width="368" height="3.5" rx="1.75" fill="#2dd4bf"/>
+    <text x="436" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#2dd4bf">02 / OPEN SCIENCE &amp; MARKETS</text>
+    <text x="436" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">Verifiable Research &amp; Audits</text>
+    <text x="436" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">OpenHypothesis (biology &amp; aging)</text>
+    <text x="436" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Project Longtail · Rerun (RCT audits)</text>
+    <text x="436" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Open Problem Lab · OpenAMP · Mispricing Desk</text>
+    <text x="436" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8b949e">primary sources · fail-closed · explicit limits</text>
+  </g>
+
+  <!-- Column 3: Texts -->
+  <g>
+    <rect x="808" y="22" width="368" height="162" rx="8" fill="#121721" stroke="#21262d" stroke-width="1"/>
+    <rect x="808" y="22" width="368" height="3.5" rx="1.75" fill="#f59e0b"/>
+    <text x="828" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#fbbf24">03 / PUBLIC KNOWLEDGE</text>
+    <text x="828" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">Open Texts, Languages &amp; Practice</text>
+    <text x="828" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Kinh Tạng Pāli · Hướng Đến Nhập Lưu</text>
+    <text x="828" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">LitMundi (95+ world classics) · Bridge (AI)</text>
+    <text x="828" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Toward Less (18 langs) · The Thread Seers</text>
+    <text x="828" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8b949e">streamentry.github.io · free · segment-aligned</text>
+  </g>
+
+  <!-- Bottom Principles Strip -->
+  <rect x="24" y="200" width="1152" height="32" rx="6" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#8b949e" text-anchor="middle">
+    <text x="168" y="220">OFFLINE BY DEFAULT</text>
+    <line x1="312" y1="208" x2="312" y2="224" stroke="#262c36" stroke-width="1"/>
+    <text x="456" y="220">TRACEABLE PRIMARY SOURCES</text>
+    <line x1="600" y1="208" x2="600" y2="224" stroke="#262c36" stroke-width="1"/>
+    <text x="744" y="220">ZERO AD SURVEILLANCE</text>
+    <line x1="888" y1="208" x2="888" y2="224" stroke="#262c36" stroke-width="1"/>
+    <text x="1032" y="220">HONEST STATUS &amp; LIMITS</text>
+  </g>
+</svg>
