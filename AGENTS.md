@@ -13,11 +13,13 @@ This is a GitHub profile repository (`cschanhniem/cschanhniem`). It is not a sof
 ```
 README.md                    # Profile page — the only file that matters
 AGENTS.md                    # This file
+assets/                      # Custom light/dark editorial SVGs and project icons
 .github/workflows/
   profile-3d.yml             # Daily 3D contribution generation
   link-check.yml             # Weekly broken link detection
   stale.yml                  # Auto-close stale issues
   repo-health.yml            # Weekly README freshness validation
+  snake.yml                  # Daily contribution snake export
 profile-3d-contrib/          # Auto-generated SVGs — do not edit manually
 ```
 
@@ -34,10 +36,10 @@ profile-3d-contrib/          # Auto-generated SVGs — do not edit manually
 
 When updating the profile README:
 
-- Keep the structure: intro → projects → stack → stats
-- Link to real repos with real descriptions
-- Update the "What I'm shipping" section when new projects ship
-- Keep the fintech and enterprise sections accurate
+- Keep the structure: header → intro & navigation → ecosystem map → software → research & markets → open texts & learning → systems & stack → 3D activity
+- Link to live projects and repos with factual, verifiable descriptions and honest status (e.g., in development, M0 CLI-only, live)
+- Use local custom SVGs in `assets/` with light/dark `<picture>` support rather than third-party badge services or emoji headers
+- Preserve clean entity names, descriptive anchor text, and canonical URLs for search and GEO discovery
 - Don't bloat it — if a project isn't worth showing, leave it out
 
 ## Workflow maintenance
